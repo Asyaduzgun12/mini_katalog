@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "AirPods Pro (2. Nesil)",
+    "tagline": "Adaptif Şeffaf Mod ve Aktif Gürültü Engelleme",
+    "price": 8499.00,
+    "category": "Ses & Kulaklık",
+    "imageUrl": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/MTJV3?wid=800&hei=800&fmt=jpeg&qlt=90",
+    "description": "H2 çip ile güçlendirilmiş yeni nesil kablosuz kulaklık. Kişiselleştirilmiş Uzamsal Ses, toza ve tere dayanıklı MagSafe şarj kutusu ile 30 saate kadar dinleme süresi sunar.",
+    "specs": {
+      "Çip": "Apple H2",
+      "Pil Ömrü": "6 Saat (Kutu ile 30 Saat)",
+      "Bağlantı": "Bluetooth 5.3 / USB-C"
+    }
+  },
+  {
+    "id": 2,
+    "name": "HomePod mini",
+    "tagline": "Odayı Dolduran 360 Derece Akustik Ses",
+    "price": 4299.00,
+    "category": "Akıllı Hoparlör",
+    "imageUrl": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/homepod-mini-select-spacegray-202110?wid=800&hei=800&fmt=jpeg&qlt=90",
+    "description": "Kompakt boyutuna rağmen derin baslar ve kristal netliğinde tizler sunan akıllı hoparlör. Siri entegrasyonu ve akıllı ev merkezi desteği ile evinizi sesinizle yönetin.",
+    "specs": {
+      "Ses": "360° Akustik Dalga Kılavuzu",
+      "Asistan": "Siri Akıllı Ev Kontrolü",
+      "Bağlantı": "Wi-Fi 802.11n / Thread"
+    }
+  },
+  {
+    "id": 3,
+    "name": "iPad Pro 11 inç (M4)",
+    "tagline": "Ultra Retina XDR Ekran ve Olağanüstü İncelik",
+    "price": 45999.00,
+    "category": "Tablet",
+    "imageUrl": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/ipad-pro-finish-select-gallery-202405-11inch-spaceblack?wid=800&hei=800&fmt=jpeg&qlt=90",
+    "description": "Yeni nesil M4 çipi, Tandem OLED ekran teknolojisi ve sadece 5.3 mm inceliğiyle profesyonel tasarım, video kurgu ve çoklu görevler için üst düzey performans.",
+    "specs": {
+      "İşlemci": "Apple M4 (9 Çekirdek CPU)",
+      "Ekran": "11 inç Ultra Retina XDR",
+      "Depolama": "256 GB NVMe"
+    }
+  },
+  {
+    "id": 4,
+    "name": "MacBook Air 13 inç (M3)",
+    "tagline": "Süper Hafif Tasarım, 18 Saate Kadar Pil",
+    "price": 52499.00,
+    "category": "Bilgisayar",
+    "imageUrl": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/mba13-midnight-select-202402?wid=800&hei=800&fmt=jpeg&qlt=90",
+    "description": "Fansız sessiz tasarımı, Liquid Retina ekranı ve 1.24 kg hafifliği ile gün boyu yanınızda taşıyabileceğiniz yüksek performanslı dizüstü bilgisayar.",
+    "specs": {
+      "İşlemci": "Apple M3 (8 Çekirdek CPU / 10 GPU)",
+      "Bellek": "16 GB Birleşik Bellek",
+      "Pil Ömrü": "18 Saate Kadar"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Apple Watch Series 10",
+    "tagline": "Şimdiye Kadarki En İnce ve Geniş Ekran",
+    "price": 18299.00,
+    "category": "Giyilebilir Teknoloji",
+    "imageUrl": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/watch-card-40-s10-202409?wid=800&hei=800&fmt=jpeg&qlt=90",
+    "description": "Geniş açılı OLED ekranı, gelişmiş uyku ve kalp sağlığı takibi, su derinliği sensörü ve 30 dakikada %80 hızlı şarj özelliği ile günlük yaşam asistanınız.",
+    "specs": {
+      "Kasa": "42 mm Jet Black Alüminyum",
+      "Dayanıklılık": "50m Suya Dayanıklı (IP6X)",
+      "Şarj": "30 Dakikada %80 Hızlı Şarj"
+    }
+  },
+  {
+    "id": 6,
+    "name": "MagSafe Şarj Aygıtı",
+    "tagline": "25W Hızlı Kablosuz Şarj Deneyimi",
+    "price": 1799.00,
+    "category": "Aksesuar",
+    "imageUrl": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/MX6X3?wid=800&hei=800&fmt=jpeg&qlt=90",
+    "description": "Mükemmel hizalanan mıknatısları sayesinde uyumlu iPhone ve AirPods modellerinizi kablosuz olarak güvenli ve yüksek hızda şarj eder.",
+    "specs": {
+      "Güç Çıkışı": "25W Maksimum Hızlı Şarj",
+      "Kablo": "1 Metre Örgülü USB-C",
+      "Uyumluluk": "Qi2 ve MagSafe"
+    }
+  }
+]
