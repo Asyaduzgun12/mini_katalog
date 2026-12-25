@@ -21,6 +21,28 @@ TNC Group Software Persona 4. Hafta **Mobil Uygulama Geliştirme (Android / iOS)
 - **Dil:** Dart
 - **UI Kütüphanesi:** `package:flutter/material.dart` (Material 3)
 
+## Çalıştırma Adımları
+
+Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
+
+1. Depoyu bilgisayarınıza klonlayın:
+   ```bash
+   git clone [https://github.com/Asyaduzgun12/mini_katalog.git](https://github.com/Asyaduzgun12/mini_katalog.git)
+   ```
+2. Proje dizinine geçin:
+   ```bash
+   cd mini_katalog
+   ```
+3. Gerekli bağımlılıkları yükleyin:
+   ```bash
+   flutter pub get
+   ```
+4. Bağlı bir Android emülatörünü veya fiziksel cihazı başlatın.
+5. Uygulamayı çalıştırın:
+   ```bash
+   flutter run
+   ```
+
 ## Proje Klasör Yapısı
 
 ```text
@@ -43,3 +65,4 @@ mini_katalog/
 │   ├── 3_cart_filled.png
 │   └── 4_cart_empty.png
 └── pubspec.yaml
+```
